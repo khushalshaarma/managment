@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+}
+
+.dark{
+  --bg: #0b1220;
+  --card: #071022;
+  --text: #e6eef8;
+}
+
+body{
+  background: linear-gradient(180deg, var(--bg), #e6f0ff 60%);
+  color: var(--text);
+}
+
+.card{
+  background: var(--card);
+}
